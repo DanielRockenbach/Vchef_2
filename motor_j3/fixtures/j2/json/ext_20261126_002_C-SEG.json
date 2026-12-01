@@ -1,0 +1,85 @@
+{
+  "contract_version": "C-SEG-v0.1",
+  "image_id": "ext_20261126_002",
+  "model_version": "sintetico_j2_sem-modelo_sha-000000000000",
+  "label_map_version": "fs103-v0.1",
+  "mask_path": "cseg/ext_20261126_002_mask.png",
+  "width_px": 480,
+  "height_px": 640,
+  "status": "ok",
+  "error_message": null,
+  "groups": [
+    {
+      "group_id": "ext_20261126_002_c48",
+      "class_id": 48,
+      "class_name": "chicken duck",
+      "pixel_count": 17216,
+      "area_fraction": 0.05604166666666666,
+      "bbox_xyxy": [
+        280,
+        300,
+        401,
+        471
+      ],
+      "score": null,
+      "demo_status": "condicional",
+      "needs_review": true,
+      "review_reasons": [
+        "classe_condicional"
+      ]
+    },
+    {
+      "group_id": "ext_20261126_002_c66",
+      "class_id": 66,
+      "class_name": "rice",
+      "pixel_count": 29979,
+      "area_fraction": 0.097587890625,
+      "bbox_xyxy": [
+        90,
+        150,
+        301,
+        331
+      ],
+      "score": null,
+      "demo_status": "selecionada",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "group_id": "ext_20261126_002_c84",
+      "class_id": 84,
+      "class_name": "carrot",
+      "pixel_count": 6798,
+      "area_fraction": 0.02212890625,
+      "bbox_xyxy": [
+        110,
+        400,
+        271,
+        481
+      ],
+      "score": null,
+      "demo_status": "selecionada",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "group_id": "ext_20261126_002_c103",
+      "class_id": 103,
+      "class_name": "other ingredients",
+      "pixel_count": 2909,
+      "area_fraction": 0.009469401041666667,
+      "bbox_xyxy": [
+        300,
+        160,
+        361,
+        221
+      ],
+      "score": null,
+      "demo_status": "residual_revisao",
+      "needs_review": true,
+      "review_reasons": [
+        "classe_residual"
+      ]
+    }
+  ]
+}

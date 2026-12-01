@@ -1,0 +1,12 @@
+{
+  "contract_version": "C-SEG-v0.1",
+  "image_id": "ext_20261126_004",
+  "model_version": "sintetico_j2_sem-modelo_sha-000000000000",
+  "label_map_version": "fs103-v0.1",
+  "mask_path": null,
+  "width_px": null,
+  "height_px": null,
+  "status": "invalid_image",
+  "error_message": "arquivo ilegivel: OSError: Truncated File Read",
+  "groups": []
+}

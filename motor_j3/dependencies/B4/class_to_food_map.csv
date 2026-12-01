@@ -1,0 +1,149 @@
+﻿class_id,class_name_raw,demo_status,candidate_count,mapping_status,food_id,preparation_id,source_record_id,revisor,justificativa
+0,background,fundo,0,unmapped,,,,,
+1,candy,nao_selecionada,0,unmapped,,,,,
+2,egg tart,nao_selecionada,0,unmapped,,,,,
+3,french fries,nao_selecionada,0,unmapped,,,,,
+4,chocolate,nao_selecionada,0,unmapped,,,,,
+5,biscuit,nao_selecionada,0,unmapped,,,,,
+6,popcorn,nao_selecionada,0,unmapped,,,,,
+7,pudding,nao_selecionada,0,unmapped,,,,,
+8,ice cream,nao_selecionada,0,unmapped,,,,,
+9,cheese butter,nao_selecionada,0,unmapped,,,,,
+10,cake,nao_selecionada,0,unmapped,,,,,
+11,wine,nao_selecionada,0,unmapped,,,,,
+12,milkshake,nao_selecionada,0,unmapped,,,,,
+13,coffee,nao_selecionada,0,unmapped,,,,,
+14,juice,nao_selecionada,0,unmapped,,,,,
+15,milk,nao_selecionada,0,unmapped,,,,,
+16,tea,nao_selecionada,0,unmapped,,,,,
+17,almond,nao_selecionada,0,unmapped,,,,,
+18,red beans,nao_selecionada,0,unmapped,,,,,
+19,cashew,nao_selecionada,0,unmapped,,,,,
+20,dried cranberries,nao_selecionada,0,unmapped,,,,,
+21,soy,nao_selecionada,0,unmapped,,,,,
+22,walnut,nao_selecionada,0,unmapped,,,,,
+23,peanut,nao_selecionada,0,unmapped,,,,,
+24,egg,nao_selecionada,0,unmapped,,,,,
+25,apple,nao_selecionada,0,unmapped,,,,,
+26,date,nao_selecionada,0,unmapped,,,,,
+27,apricot,nao_selecionada,0,unmapped,,,,,
+28,avocado,nao_selecionada,0,unmapped,,,,,
+29,banana,nao_selecionada,0,unmapped,,,,,
+30,strawberry,nao_selecionada,0,unmapped,,,,,
+31,cherry,nao_selecionada,0,unmapped,,,,,
+32,blueberry,nao_selecionada,0,unmapped,,,,,
+33,raspberry,nao_selecionada,0,unmapped,,,,,
+34,mango,nao_selecionada,0,unmapped,,,,,
+35,olives,nao_selecionada,0,unmapped,,,,,
+36,peach,nao_selecionada,0,unmapped,,,,,
+37,lemon,nao_selecionada,0,unmapped,,,,,
+38,pear,nao_selecionada,0,unmapped,,,,,
+39,fig,nao_selecionada,0,unmapped,,,,,
+40,pineapple,nao_selecionada,0,unmapped,,,,,
+41,grape,nao_selecionada,0,unmapped,,,,,
+42,kiwi,nao_selecionada,0,unmapped,,,,,
+43,melon,nao_selecionada,0,unmapped,,,,,
+44,orange,nao_selecionada,0,unmapped,,,,,
+45,watermelon,nao_selecionada,0,unmapped,,,,,
+46,steak,selecionada,60,ambiguous,taco4_0328,prep_cozido,328,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Carne bovina cozida pode ser servido em pedaços, mas nao representa necessariamente bife (steak). Confirmar formato e corte. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0335,prep_grelhado,335,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0337,prep_grelhado,337,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte grelhado compativel com bife; carboidratos do registro estao indisponiveis (valor negativo sinalizado na B3). Resultado parcial. ALERTA: nutrientes nao numericos (carbs_g=source_negative). Nunca preencher por zero. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0340,prep_nao_declarado,340,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Contra-file a milanesa pode representar um bife empanado; confirmar empanamento. O preparo aparece no nome, apesar de preparation_name=nao_declarado. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0342,prep_grelhado,342,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0344,prep_grelhado,344,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0346,prep_grelhado,346,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0349,prep_cozido,349,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Coxao duro cozido: somente se o alimento da foto for de fato esse corte/preparo. Nao assumir a partir de steak. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0351,prep_cozido,351,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Coxao mole cozido: so com confirmacao explicita do corte e preparo; carne cozida nao e automaticamente bife. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0358,prep_grelhado,358,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0359,prep_cozido,359,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Flanco cozido: corte e preparo nao sao inferidos da mascara; revisar antes de oferecer como opcao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0361,prep_cozido,361,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Fraldinha cozida: pode aparecer em fatias, mas requer confirmacao especifica de corte e preparo. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0363,prep_cozido,363,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Lagarto cozido: a classe steak nao basta para identificar esse tipo de carne. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0368,prep_grelhado,368,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0370,prep_grelhado,370,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0371,prep_cozido,371,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Musculo cozido: nao e um bife tipico; revisar somente se a pessoa confirmar esse tipo de alimento. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0374,prep_cozido,374,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Paleta cozida: nao e bife tipico; exige confirmacao do corte e do preparo. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0377,prep_grelhado,377,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,ambiguous,taco4_0378,prep_cozido,378,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Peito bovino cozido: so considerar com confirmacao explicita; nao presumir a partir de steak. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0381,prep_grelhado,381,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+46,steak,selecionada,60,verified,taco4_0383,prep_grelhado,383,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Corte bovino grelhado plausivel como bife, mas o modelo nao determina o corte nem a presenca de gordura. Confirmacao humana obrigatoria. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+47,pork,selecionada,11,verified,taco4_0428,prep_frito,428,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Carne suina preparada plausivel; confirmar corte, forma de preparo e parte comestivel (sem osso) na porcao pesada. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+47,pork,selecionada,11,verified,taco4_0429,prep_grelhado,429,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Carne suina preparada plausivel; confirmar corte, forma de preparo e parte comestivel (sem osso) na porcao pesada. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+47,pork,selecionada,11,ambiguous,taco4_0430,prep_assado,430,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Costela suina assada: e porco, mas pode ter formato diferente das regioes segmentadas; exigir escolha explicita. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+47,pork,selecionada,11,verified,taco4_0432,prep_assado,432,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Carne suina preparada plausivel; confirmar corte, forma de preparo e parte comestivel (sem osso) na porcao pesada. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+47,pork,selecionada,11,verified,taco4_0435,prep_assado,435,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Carne suina preparada plausivel; confirmar corte, forma de preparo e parte comestivel (sem osso) na porcao pesada. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+48,chicken duck,condicional,0,ambiguous,,,,,
+49,sausage,nao_selecionada,0,unmapped,,,,,
+50,fried meat,nao_selecionada,0,unmapped,,,,,
+51,lamb,nao_selecionada,0,unmapped,,,,,
+52,sauce,nao_selecionada,0,unmapped,,,,,
+53,crab,nao_selecionada,0,unmapped,,,,,
+54,fish,nao_selecionada,0,unmapped,,,,,
+55,shellfish,nao_selecionada,0,unmapped,,,,,
+56,shrimp,nao_selecionada,0,unmapped,,,,,
+57,soup,nao_selecionada,0,unmapped,,,,,
+58,bread,selecionada,9,ambiguous,taco4_0140,prep_assado,140,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Pao de queijo assado e produto distinto de paes comuns; usar apenas quando reconhecido e confirmado como tal. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0048,prep_nao_declarado,48,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0049,prep_nao_declarado,49,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0050,prep_nao_declarado,50,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0051,prep_nao_declarado,51,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0052,prep_nao_declarado,52,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0053,prep_nao_declarado,53,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+58,bread,selecionada,9,verified,taco4_0054,prep_nao_declarado,54,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de pao pronto plausivel; usuario precisa identificar variedade exata. O campo preparation_name pode nao detalhar a forma de fabricacao. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+59,corn,nao_selecionada,0,unmapped,,,,,
+60,hamburg,nao_selecionada,0,unmapped,,,,,
+61,pizza,nao_selecionada,0,unmapped,,,,,
+62,hanamaki baozi,nao_selecionada,0,unmapped,,,,,
+63,wonton dumplings,nao_selecionada,0,unmapped,,,,,
+64,pasta,nao_selecionada,0,unmapped,,,,,
+65,noodles,nao_selecionada,0,unmapped,,,,,
+66,rice,selecionada,6,verified,taco4_0001,prep_cozido,1,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Arroz cozido plausivel; o modelo nao distingue integral/tipo 1/tipo 2. Verificar tipo e massa ja cozida. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+66,rice,selecionada,6,verified,taco4_0003,prep_cozido,3,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Arroz cozido plausivel; o modelo nao distingue integral/tipo 1/tipo 2. Verificar tipo e massa ja cozida. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+66,rice,selecionada,6,verified,taco4_0005,prep_cozido,5,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Arroz cozido plausivel; o modelo nao distingue integral/tipo 1/tipo 2. Verificar tipo e massa ja cozida. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+67,pie,nao_selecionada,0,unmapped,,,,,
+68,tofu,nao_selecionada,0,unmapped,,,,,
+69,eggplant,nao_selecionada,0,unmapped,,,,,
+70,potato,selecionada,9,ambiguous,taco4_0086,prep_cozido,86,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Batata-baroa (mandioquinha) e diferente de batata inglesa. So considerar se o usuario identificar a especie. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+70,potato,selecionada,9,ambiguous,taco4_0088,prep_cozido,88,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Batata-doce e diferente de batata inglesa. Confirmar especie e preparo antes de usar. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+70,potato,selecionada,9,ambiguous,taco4_0090,prep_frito,90,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Chips industrializados: categoria/forma especifica, nao equivale a batata cozida ou frita caseira. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+70,potato,selecionada,9,ambiguous,taco4_0091,prep_cozido,91,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Batata inglesa cozida e opcao adequada; gordura aparece como Tr (ausente numerico), nunca converter em zero. ALERTA: nutrientes nao numericos (fat_g=trace). Nunca preencher por zero. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+70,potato,selecionada,9,ambiguous,taco4_0093,prep_frito,93,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Batata inglesa frita: requer confirmar fritura; FoodSeg103 tambem possui classe separada french fries. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+70,potato,selecionada,9,verified,taco4_0094,prep_nao_declarado,94,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Batata inglesa saute: preparar de acordo com o nome canonico da TACO; preparation_name generico nao substitui o nome. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+71,garlic,nao_selecionada,0,unmapped,,,,,
+72,cauliflower,nao_selecionada,0,unmapped,,,,,
+73,tomato,selecionada,5,verified,taco4_0157,prep_cru,157,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tomate cru com semente e compativel como opcao; confirmar que o tomate nao foi processado/cozido. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+73,tomato,selecionada,5,ambiguous,taco4_0161,prep_nao_declarado,161,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tomate, salada pode ser compativel apos confirmar o tipo; gordura Tr, logo sem total completo de macros. ALERTA: nutrientes nao numericos (fat_g=trace). Nunca preencher por zero. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+74,kelp,nao_selecionada,0,unmapped,,,,,
+75,seaweed,nao_selecionada,0,unmapped,,,,,
+76,spring onion,nao_selecionada,0,unmapped,,,,,
+77,rape,nao_selecionada,0,unmapped,,,,,
+78,ginger,nao_selecionada,0,unmapped,,,,,
+79,okra,nao_selecionada,0,unmapped,,,,,
+80,lettuce,selecionada,4,verified,taco4_0077,prep_cru,77,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de alface crua compativel; a variedade nao e identificavel com confianca por uma classe visual generica. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+80,lettuce,selecionada,4,verified,taco4_0078,prep_cru,78,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de alface crua compativel; a variedade nao e identificavel com confianca por uma classe visual generica. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+80,lettuce,selecionada,4,verified,taco4_0079,prep_cru,79,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de alface crua compativel; a variedade nao e identificavel com confianca por uma classe visual generica. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+80,lettuce,selecionada,4,verified,taco4_0080,prep_cru,80,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Tipo de alface crua compativel; a variedade nao e identificavel com confianca por uma classe visual generica. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+81,pumpkin,nao_selecionada,0,unmapped,,,,,
+82,cucumber,nao_selecionada,0,unmapped,,,,,
+83,white radish,nao_selecionada,0,unmapped,,,,,
+84,carrot,selecionada,2,verified,taco4_0109,prep_cozido,109,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Cenoura crua/cozida compativel; escolha depende da preparacao realmente consumida. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+84,carrot,selecionada,2,verified,taco4_0110,prep_cru,110,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Cenoura crua/cozida compativel; escolha depende da preparacao realmente consumida. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+85,asparagus,nao_selecionada,0,unmapped,,,,,
+86,bamboo shoots,nao_selecionada,0,unmapped,,,,,
+87,broccoli,selecionada,2,verified,taco4_0100,prep_cozido,100,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Brocolis cru/cozido compativel; confirmar a preparacao real. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+87,broccoli,selecionada,2,verified,taco4_0101,prep_cru,101,Integrante B - aceite da triagem em lote,"Triagem semantica assistida por IA, aprovada em lote pelo Integrante B. Brocolis cru/cozido compativel; confirmar a preparacao real. O usuario deve confirmar alimento, preparo e massa no C-REVIEW."
+88,celery stick,nao_selecionada,0,unmapped,,,,,
+89,cilantro mint,nao_selecionada,0,unmapped,,,,,
+90,snow peas,nao_selecionada,0,unmapped,,,,,
+91,cabbage,nao_selecionada,0,unmapped,,,,,
+92,bean sprouts,nao_selecionada,0,unmapped,,,,,
+93,onion,nao_selecionada,0,unmapped,,,,,
+94,pepper,nao_selecionada,0,unmapped,,,,,
+95,green beans,nao_selecionada,0,unmapped,,,,,
+96,French beans,nao_selecionada,0,unmapped,,,,,
+97,king oyster mushroom,nao_selecionada,0,unmapped,,,,,
+98,shiitake,nao_selecionada,0,unmapped,,,,,
+99,enoki mushroom,nao_selecionada,0,unmapped,,,,,
+100,oyster mushroom,nao_selecionada,0,unmapped,,,,,
+101,white button mushroom,nao_selecionada,0,unmapped,,,,,
+102,salad,nao_selecionada,0,unmapped,,,,,
+103,other ingredients,residual_revisao,0,unmapped,,,,,

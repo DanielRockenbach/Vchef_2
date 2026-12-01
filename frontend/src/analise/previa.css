@@ -1,0 +1,36 @@
+.previa-analise { max-width: 82rem; }
+.analise-cabecalho { margin-bottom: 1.6rem; }
+.analise-cabecalho h1 { margin-top: 1rem; margin-bottom: .9rem; }
+.analise-aviso { padding: .65rem .8rem; border-radius: .6rem; background: var(--ativo); color: var(--texto); }
+.analise-grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 1rem; align-items: start; }
+.analise-resultados, .analise-foto, .analise-secao, .analise-revisao, .analise-detalhe { display: grid; gap: .85rem; }
+.analise-foto h2, .analise-secao h2, .analise-detalhe h3 { margin: 0; }
+.analise-foto img { width: 100%; max-height: 22rem; object-fit: contain; border: 1px solid var(--borda); border-radius: .6rem; }
+.analise-nome-foto, .analise-id { overflow-wrap: anywhere; }
+.analise-id { font-size: .82rem; }
+.analise-seletor { cursor: pointer; }
+.analise-foto input:focus-visible + .analise-seletor { outline: 2px solid var(--foco); outline-offset: 3px; }
+.analise-secao > button, .analise-revisao > button { justify-self: start; }
+.analise-modos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.analise-modos > label:last-child { grid-column: 1 / -1; }
+.analise-campos { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr) minmax(5rem, 1fr); gap: .6rem; }
+.analise-modos select, .analise-campos input { margin-top: .3rem; }
+.analise-checkbox { display: flex; align-items: center; gap: .5rem; }
+.analise-checkbox input { width: 1rem; min-height: 1rem; accent-color: var(--acento); margin: 0; }
+.analise-item { border: 1px solid var(--borda); border-radius: .7rem; padding: .75rem; }
+.analise-kcal { display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
+.analise-kcal strong { font-size: 1.9rem; }
+.analise-tabela { overflow: auto; }
+.analise-tabela table { width: 100%; border-collapse: collapse; text-align: start; }
+.analise-tabela :is(th, td) { padding: .55rem; border-bottom: 1px solid var(--borda); text-align: inherit; }
+.analise-tabela thead { background: var(--lateral); }
+.analise-tabela small { display: block; color: var(--muted); }
+.analise-detalhe ul { margin: 0; padding-inline-start: 1.25rem; }
+
+@media (max-width: 850px) {
+  .analise-grade { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 530px) {
+  .analise-campos { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,105 @@
+class_id,class_name_raw,label_map_version,usada_no_treino,demo_status,gera_grupo_cseg,needs_review_padrao,n_img_train,px_share_alimento_train,cobertura_mediana_train,taco_food_base_sugerida,status_plausibilidade,motivo,observacao
+0,background,fs103-v0.1,True,fundo,False,,4982,,0.4788795788323429,,,,
+1,candy,fs103-v0.1,True,nao_selecionada,True,True,21,0.0009165049993203,0.049984058664116,,sem_correspondencia,,bala/doce genérico sem registro equivalente
+2,egg tart,fs103-v0.1,True,nao_selecionada,True,True,3,7.985290552111701e-05,0.2765045166015625,,sem_correspondencia,,sem registro de torta de ovo
+3,french fries,fs103-v0.1,True,nao_selecionada,True,True,166,0.0155954269289287,0.1636734008789062,Batata,plausivel,,conferir preparo frito
+4,chocolate,fs103-v0.1,True,nao_selecionada,True,True,49,0.0012101981998553,0.061737060546875,Chocolate,plausivel,,
+5,biscuit,fs103-v0.1,True,nao_selecionada,True,True,218,0.0090147532252437,0.1636011760772865,Biscoito,plausivel,,tipo de biscoito a escolher
+6,popcorn,fs103-v0.1,True,nao_selecionada,True,True,10,0.0015525583634613,0.2646429565771387,Pipoca,plausivel,,
+7,pudding,fs103-v0.1,True,nao_selecionada,True,True,4,0.0002548345194272,0.2083331184208113,,sem_correspondencia,,sem registro de pudim
+8,ice cream,fs103-v0.1,True,nao_selecionada,True,True,636,0.0221011758053091,0.0941631407468479,,sem_correspondencia,,sem registro de sorvete
+9,cheese butter,fs103-v0.1,True,nao_selecionada,True,True,276,0.0112092714655352,0.057614209208641,Queijo | Manteiga,ambiguo,,classe composta queijo+manteiga
+10,cake,fs103-v0.1,True,nao_selecionada,True,True,333,0.0181812197898071,0.248664343786295,Bolo,plausivel,,tipo de bolo a escolher
+11,wine,fs103-v0.1,True,nao_selecionada,True,True,96,0.0025822086874162,0.0391447005789909,,sem_correspondencia,,sem registro de vinho
+12,milkshake,fs103-v0.1,True,nao_selecionada,True,True,80,0.004305468174259,0.2251154581705729,Bebida láctea,ambiguo,,milkshake não equivale a bebida láctea
+13,coffee,fs103-v0.1,True,nao_selecionada,True,True,127,0.0010126407813698,0.029173843503937,Café,plausivel,,
+14,juice,fs103-v0.1,True,nao_selecionada,True,True,129,0.0055549627646588,0.1221870659052322,,ambiguo,,suco depende da fruta; sem registro genérico
+15,milk,fs103-v0.1,True,nao_selecionada,True,True,45,0.0010270992986452,0.1191458947556508,Leite,plausivel,,
+16,tea,fs103-v0.1,True,nao_selecionada,True,True,24,0.000232275385422,0.0326659461232692,Chá,plausivel,,
+17,almond,fs103-v0.1,True,nao_selecionada,True,True,70,0.0006944456837544,0.0547294495597718,Amêndoa,plausivel,,
+18,red beans,fs103-v0.1,True,nao_selecionada,True,True,20,0.0009984442913254,0.0904982386635242,Feijão,ambiguo,,tipo de feijão não identificável; classe rara (20 imgs)
+19,cashew,fs103-v0.1,True,nao_selecionada,True,True,13,0.0001973009481126,0.0550196720227468,Castanha-de-caju,plausivel,,
+20,dried cranberries,fs103-v0.1,True,nao_selecionada,True,True,18,0.0002127990252997,0.0424527465758259,,sem_correspondencia,,sem registro de cranberry
+21,soy,fs103-v0.1,True,nao_selecionada,True,True,32,0.0028712409663734,0.1345375307089906,Soja,ambiguo,,grão de soja vs. molho de soja não distinguíveis pelo nome
+22,walnut,fs103-v0.1,True,nao_selecionada,True,True,41,0.0005116630960042,0.0630331615570501,Noz,plausivel,,
+23,peanut,fs103-v0.1,True,nao_selecionada,True,True,7,9.17189347765514e-05,0.0164607662918108,Amendoim,plausivel,,
+24,egg,fs103-v0.1,True,nao_selecionada,True,True,223,0.0137667431580292,0.1214296144859813,Ovo,plausivel,,preparo a escolher
+25,apple,fs103-v0.1,True,nao_selecionada,True,True,106,0.002807689745208,0.1055847278492441,Maçã,plausivel,,
+26,date,fs103-v0.1,True,nao_selecionada,True,True,7,0.0002026816965372,0.0563315346249478,,sem_correspondencia,,sem registro de tâmara
+27,apricot,fs103-v0.1,True,nao_selecionada,True,True,22,0.0015978501764241,0.0934645642024047,,sem_correspondencia,,sem registro de damasco
+28,avocado,fs103-v0.1,True,nao_selecionada,True,True,57,0.0030776444754728,0.0823256612847818,Abacate,plausivel,,
+29,banana,fs103-v0.1,True,nao_selecionada,True,True,100,0.0034195596629817,0.0912428421139117,Banana,plausivel,,variedade a escolher
+30,strawberry,fs103-v0.1,True,nao_selecionada,True,True,388,0.012652730751946,0.1107991536458333,Morango,plausivel,,
+31,cherry,fs103-v0.1,True,nao_selecionada,True,True,159,0.0036631569330179,0.0697489502367551,,sem_correspondencia,,sem registro de cereja
+32,blueberry,fs103-v0.1,True,nao_selecionada,True,True,152,0.0034052939259367,0.055687086936268,,sem_correspondencia,,sem registro de mirtilo
+33,raspberry,fs103-v0.1,True,nao_selecionada,True,True,47,0.0010902752181648,0.0715230305989583,,sem_correspondencia,,sem registro de framboesa
+34,mango,fs103-v0.1,True,nao_selecionada,True,True,43,0.0009047265974423,0.1145001340123291,Manga,plausivel,,
+35,olives,fs103-v0.1,True,nao_selecionada,True,True,43,0.0004896207498004,0.0452423095703125,Azeitona,plausivel,,
+36,peach,fs103-v0.1,True,nao_selecionada,True,True,73,0.0029855733213841,0.1323903401692708,Pêssego,ambiguo,,nenhum registro com os 4 nutrientes
+37,lemon,fs103-v0.1,True,nao_selecionada,True,True,423,0.0090625379302316,0.0665958180147058,Limão,plausivel,,
+38,pear,fs103-v0.1,True,nao_selecionada,True,True,30,0.0012292740387452,0.1233623597680068,Pêra,plausivel,,
+39,fig,fs103-v0.1,True,nao_selecionada,True,True,21,0.0018544911021782,0.1533864350648021,Figo,plausivel,,
+40,pineapple,fs103-v0.1,True,nao_selecionada,True,True,94,0.005234029845812,0.1272840954008556,Abacaxi,plausivel,,
+41,grape,fs103-v0.1,True,nao_selecionada,True,True,123,0.0026763098045069,0.0828418916868932,Uva,plausivel,,
+42,kiwi,fs103-v0.1,True,nao_selecionada,True,True,38,0.0013247293194051,0.0742024750220573,Kiwi,plausivel,,
+43,melon,fs103-v0.1,True,nao_selecionada,True,True,20,0.0008745490110084,0.0959842973171229,Melão,ambiguo,,nenhum registro com os 4 nutrientes
+44,orange,fs103-v0.1,True,nao_selecionada,True,True,183,0.0033370377557794,0.08774609375,Laranja,plausivel,,variedade a escolher
+45,watermelon,fs103-v0.1,True,nao_selecionada,True,True,29,0.0015087814355014,0.1831512451171875,Melancia,ambiguo,,nenhum registro com os 4 nutrientes
+46,steak,fs103-v0.1,True,selecionada,True,False,728,0.0473400242592333,0.1720614464073644,Carne,plausivel,carne bovina; corte/preparo confirmados pelo usuário,carne bovina; corte e preparo a escolher (muitos registros)
+47,pork,fs103-v0.1,True,selecionada,True,False,474,0.0511432195727434,0.1864064534505208,Porco,plausivel,carne suína; corte/preparo confirmados pelo usuário,corte e preparo a escolher
+48,chicken duck,fs103-v0.1,True,condicional,True,True,848,0.104597063233418,0.2061380173447161,Frango,ambiguo,"frango é central em refeições brasileiras, mas a classe da fonte funde frango+pato: exige aceite do B",classe composta frango+pato; TACO só tem frango
+49,sausage,fs103-v0.1,True,nao_selecionada,True,True,196,0.0140626090900738,0.1121181303339324,Lingüiça,ambiguo,,salsicha/linguiça indistintas
+50,fried meat,fs103-v0.1,True,nao_selecionada,True,True,154,0.0197341979097788,0.1540412902832031,Carne,ambiguo,,carne frita de espécie indefinida
+51,lamb,fs103-v0.1,True,nao_selecionada,True,True,71,0.0065127223058209,0.2527618408203125,,sem_correspondencia,,sem registro de cordeiro
+52,sauce,fs103-v0.1,True,nao_selecionada,True,True,818,0.0289039840558695,0.0721431993430152,,sem_correspondencia,,molho genérico; composição desconhecida
+53,crab,fs103-v0.1,True,nao_selecionada,True,True,14,0.0010402126288144,0.1504119921043381,Caranguejo,plausivel,,
+54,fish,fs103-v0.1,True,nao_selecionada,True,True,258,0.0211176978425975,0.1939697265625,Pescada | Merluza | Salmão | Sardinha | Atum | Abadejo,ambiguo,,espécie de peixe não identificável
+55,shellfish,fs103-v0.1,True,nao_selecionada,True,True,30,0.0033892093864967,0.2087815097863358,Caranguejo | Camarão,ambiguo,,frutos do mar genéricos
+56,shrimp,fs103-v0.1,True,nao_selecionada,True,True,99,0.009559531775804,0.1747894287109375,Camarão,plausivel,,
+57,soup,fs103-v0.1,True,nao_selecionada,True,True,67,0.0031061857809273,0.1393738086443132,Caldo de carne | Caldo de galinha,ambiguo,,sopa de composição desconhecida
+58,bread,fs103-v0.1,True,selecionada,True,False,991,0.0712250989789164,0.1804782774390244,Pão,plausivel,pão; tipo confirmado pelo usuário,tipo de pão a escolher
+59,corn,fs103-v0.1,True,nao_selecionada,True,True,343,0.0291439180740786,0.1207173665364583,Milho,plausivel,,
+60,hamburg,fs103-v0.1,True,nao_selecionada,True,True,5,0.0005269414635718,0.2573191324869792,Hambúrguer,plausivel,,
+61,pizza,fs103-v0.1,True,nao_selecionada,True,True,54,0.0033865651769515,0.3074671427408854,,sem_correspondencia,,sem registro de pizza
+62,hanamaki baozi,fs103-v0.1,True,nao_selecionada,True,True,19,0.0010732413108943,0.1621805826822916,,sem_correspondencia,,sem registro equivalente
+63,wonton dumplings,fs103-v0.1,True,nao_selecionada,True,True,9,0.0014996703255022,0.2503087504405357,,sem_correspondencia,,sem registro equivalente
+64,pasta,fs103-v0.1,True,nao_selecionada,True,True,114,0.0219252230235907,0.1532643636067708,Macarrão,plausivel,,
+65,noodles,fs103-v0.1,True,nao_selecionada,True,True,187,0.0275739795683433,0.1889548203812316,Macarrão | Yakisoba,ambiguo,,tipo de massa/preparo indefinido
+66,rice,fs103-v0.1,True,selecionada,True,False,464,0.0432002068792616,0.1376149601920149,Arroz,plausivel,arroz: base da refeição brasileira,tipo (branco/integral) a escolher
+67,pie,fs103-v0.1,True,nao_selecionada,True,True,397,0.028590585381679,0.2188313802083333,Empada,ambiguo,,torta doce ou salgada indistinta
+68,tofu,fs103-v0.1,True,nao_selecionada,True,True,48,0.0038070158671658,0.1431776133016599,Soja,ambiguo,,sem registro de tofu
+69,eggplant,fs103-v0.1,True,nao_selecionada,True,True,19,0.0010169050287708,0.1536140698538518,Berinjela,plausivel,,
+70,potato,fs103-v0.1,True,selecionada,True,False,785,0.0535802737231776,0.1286417643229166,Batata,plausivel,batata: frequente; preparo confirmado pelo usuário,preparo a escolher
+71,garlic,fs103-v0.1,True,nao_selecionada,True,True,73,0.0012041912362701,0.0295798468933594,Alho,plausivel,,
+72,cauliflower,fs103-v0.1,True,nao_selecionada,True,True,157,0.0041522382401339,0.07861328125,Couve-flor,plausivel,,
+73,tomato,fs103-v0.1,True,selecionada,True,False,790,0.0204200437144774,0.0629404918688563,Tomate,plausivel,tomate (regiões pequenas: cobertura mediana ~6%),
+74,kelp,fs103-v0.1,True,nao_selecionada,True,True,1,1.5687437812479897e-06,0.0624149659863945,,sem_correspondencia,,sem registro de alga kelp
+75,seaweed,fs103-v0.1,True,nao_selecionada,True,True,7,0.0003256754834932,0.1750539143880208,,sem_correspondencia,,sem registro de alga
+76,spring onion,fs103-v0.1,True,nao_selecionada,True,True,133,0.0020764042296315,0.0291849772135416,Cebolinha,plausivel,,
+77,rape,fs103-v0.1,True,nao_selecionada,True,True,54,0.0023886248499089,0.0947726679285224,,sem_correspondencia,,sem registro de folha de colza
+78,ginger,fs103-v0.1,True,nao_selecionada,True,True,23,0.0006732163486329,0.0618493323255228,,sem_correspondencia,,sem registro de gengibre
+79,okra,fs103-v0.1,True,nao_selecionada,True,True,15,0.0011865730039999,0.1888444444444444,Quiabo,plausivel,,
+80,lettuce,fs103-v0.1,True,selecionada,True,False,403,0.0199968457991182,0.0891024061755769,Alface,plausivel,alface,variedade a escolher
+81,pumpkin,fs103-v0.1,True,nao_selecionada,True,True,72,0.0069410235541514,0.1314184571559706,Abóbora,plausivel,,
+82,cucumber,fs103-v0.1,True,nao_selecionada,True,True,369,0.0160129559941444,0.0865540963101938,Pepino,ambiguo,,nenhum registro com os 4 nutrientes
+83,white radish,fs103-v0.1,True,nao_selecionada,True,True,36,0.0011753254957939,0.0687989424673469,Nabo | Rabanete,ambiguo,,rabanete branco/nabo indistintos
+84,carrot,fs103-v0.1,True,selecionada,True,False,881,0.0204870739562519,0.0845415902407779,Cenoura,plausivel,cenoura,
+85,asparagus,fs103-v0.1,True,nao_selecionada,True,True,187,0.0095397181571412,0.1270599922847507,,sem_correspondencia,,sem registro de aspargo
+86,bamboo shoots,fs103-v0.1,True,nao_selecionada,True,True,3,1.0482799043957957e-05,0.0657054352685699,,sem_correspondencia,,sem registro de broto de bambu
+87,broccoli,fs103-v0.1,True,selecionada,True,False,704,0.0405447057984644,0.1125284830729166,Brócolis,plausivel,brócolis,
+88,celery stick,fs103-v0.1,True,nao_selecionada,True,True,164,0.0046694047628912,0.0808013916015625,Aipo,plausivel,,
+89,cilantro mint,fs103-v0.1,True,nao_selecionada,True,True,636,0.0142140591198106,0.0522994995117187,Coentro,ambiguo,,classe composta coentro+hortelã
+90,snow peas,fs103-v0.1,True,nao_selecionada,True,True,48,0.0009126395633492,0.0895756625343376,Ervilha,ambiguo,,ervilha-torta (vagem) vs. grão
+91,cabbage,fs103-v0.1,True,nao_selecionada,True,True,94,0.0048439555065707,0.1124763309447454,Repolho,plausivel,,
+92,bean sprouts,fs103-v0.1,True,nao_selecionada,True,True,24,0.0017293515131017,0.0813036420898437,,sem_correspondencia,,sem registro de broto de feijão
+93,onion,fs103-v0.1,True,nao_selecionada,True,True,374,0.0095931905201001,0.0552131456557026,Cebola,plausivel,,
+94,pepper,fs103-v0.1,True,nao_selecionada,True,True,305,0.0094104703401406,0.0632731119791666,Pimentão,ambiguo,,pepper pode ser pimentão ou pimenta
+95,green beans,fs103-v0.1,True,nao_selecionada,True,True,152,0.0070484701070988,0.091278076171875,Vagem,plausivel,,
+96,French beans,fs103-v0.1,True,nao_selecionada,True,True,253,0.0117815590282988,0.1098839087194279,Vagem,plausivel,,
+97,king oyster mushroom,fs103-v0.1,True,nao_selecionada,True,True,10,0.0001562118296613,0.0708167959819804,,sem_correspondencia,,sem registro de cogumelo
+98,shiitake,fs103-v0.1,True,nao_selecionada,True,True,82,0.0051794696210212,0.0878092589991052,,sem_correspondencia,,sem registro de cogumelo
+99,enoki mushroom,fs103-v0.1,True,nao_selecionada,True,True,6,0.0004228213313616,0.0718181057942708,,sem_correspondencia,,sem registro de cogumelo
+100,oyster mushroom,fs103-v0.1,True,nao_selecionada,True,True,7,0.0002406239235123,0.0467493472062027,,sem_correspondencia,,sem registro de cogumelo
+101,white button mushroom,fs103-v0.1,True,nao_selecionada,True,True,99,0.0029458644409899,0.0954030354817708,,sem_correspondencia,,sem registro de cogumelo
+102,salad,fs103-v0.1,True,nao_selecionada,True,True,12,0.0002526575134114,0.1479740142822265,Salada,ambiguo,,composição da salada desconhecida
+103,other ingredients,fs103-v0.1,True,residual_revisao,True,True,155,0.0048329499354165,0.0620829264322916,,nunca_mapear,,classe residual da fonte: nunca gera correspondência automática

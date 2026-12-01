@@ -1,0 +1,71 @@
+{
+  "estado": "cinco_pratos_aprovados_pela_API",
+  "segundos": 151.36,
+  "verificacoes": [
+    "login",
+    "CSRF",
+    "upload inválido e acima do limite",
+    "isolamento entre contas",
+    "idempotência da segmentação",
+    "validação da revisão",
+    "salvamento sem fotos",
+    "descarte"
+  ],
+  "casos": [
+    {
+      "caso": "ext_20261128_811",
+      "rapida_kcal": 225.57675170898438,
+      "delta_F4_kcal": 6.103515625e-05,
+      "C_MEAL": "needs_review",
+      "TACO_kcal": null,
+      "pixels_divergentes": 0,
+      "mesmo_png": true,
+      "revisao_sem_refazer_mascara": true,
+      "segundos": 29.22
+    },
+    {
+      "caso": "ext_20261128_812",
+      "rapida_kcal": 245.83241271972656,
+      "delta_F4_kcal": 9.1552734375e-05,
+      "C_MEAL": "partial",
+      "TACO_kcal": 137.34154733333335,
+      "pixels_divergentes": 0,
+      "mesmo_png": true,
+      "revisao_sem_refazer_mascara": true,
+      "segundos": 30.95
+    },
+    {
+      "caso": "ext_20261128_813",
+      "rapida_kcal": 107.00779724121094,
+      "delta_F4_kcal": 3.814697265625e-05,
+      "C_MEAL": "complete",
+      "TACO_kcal": 98.82791400000002,
+      "pixels_divergentes": 0,
+      "mesmo_png": true,
+      "revisao_sem_refazer_mascara": true,
+      "segundos": 29.45
+    },
+    {
+      "caso": "ext_20261128_814",
+      "rapida_kcal": 316.8221740722656,
+      "delta_F4_kcal": 0.00030517578125,
+      "C_MEAL": "partial",
+      "TACO_kcal": 257.4351593378916,
+      "pixels_divergentes": 0,
+      "mesmo_png": true,
+      "revisao_sem_refazer_mascara": true,
+      "segundos": 25.42
+    },
+    {
+      "caso": "ext_20261128_815",
+      "rapida_kcal": 545.886962890625,
+      "delta_F4_kcal": 0.00018310546875,
+      "C_MEAL": "partial",
+      "TACO_kcal": 373.87685767122497,
+      "pixels_divergentes": 0,
+      "mesmo_png": true,
+      "revisao_sem_refazer_mascara": true,
+      "segundos": 25.63
+    }
+  ]
+}

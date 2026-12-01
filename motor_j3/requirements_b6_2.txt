@@ -1,0 +1,4 @@
+# Inference stack verified in the B6.2 development environment.
+# On Colab, install the mutually compatible torch/torchvision pair supported there.
+torch==2.10.0
+torchvision==0.25.0

@@ -1,0 +1,12 @@
+{
+  "contract_version": "C-SEG-v0.1",
+  "image_id": "ext_20261126_003",
+  "model_version": "sintetico_j2_sem-modelo_sha-000000000000",
+  "label_map_version": "fs103-v0.1",
+  "mask_path": "cseg/ext_20261126_003_mask.png",
+  "width_px": 640,
+  "height_px": 480,
+  "status": "no_food",
+  "error_message": null,
+  "groups": []
+}

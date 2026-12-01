@@ -1,0 +1,85 @@
+{
+  "contract_version": "C-SEG-v0.1",
+  "image_id": "ext_20261126_001",
+  "model_version": "sintetico_j2_sem-modelo_sha-000000000000",
+  "label_map_version": "fs103-v0.1",
+  "mask_path": "cseg/ext_20261126_001_mask.png",
+  "width_px": 640,
+  "height_px": 480,
+  "status": "ok",
+  "error_message": null,
+  "groups": [
+    {
+      "group_id": "ext_20261126_001_c48",
+      "class_id": 48,
+      "class_name": "chicken duck",
+      "pixel_count": 17231,
+      "area_fraction": 0.05609049479166667,
+      "bbox_xyxy": [
+        350,
+        110,
+        501,
+        251
+      ],
+      "score": null,
+      "demo_status": "condicional",
+      "needs_review": true,
+      "review_reasons": [
+        "classe_condicional"
+      ]
+    },
+    {
+      "group_id": "ext_20261126_001_c52",
+      "class_id": 52,
+      "class_name": "sauce",
+      "pixel_count": 1639,
+      "area_fraction": 0.005335286458333333,
+      "bbox_xyxy": [
+        250,
+        320,
+        301,
+        361
+      ],
+      "score": null,
+      "demo_status": "nao_selecionada",
+      "needs_review": true,
+      "review_reasons": [
+        "classe_nao_selecionada"
+      ]
+    },
+    {
+      "group_id": "ext_20261126_001_c66",
+      "class_id": 66,
+      "class_name": "rice",
+      "pixel_count": 25701,
+      "area_fraction": 0.083662109375,
+      "bbox_xyxy": [
+        150,
+        120,
+        331,
+        301
+      ],
+      "score": null,
+      "demo_status": "selecionada",
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "group_id": "ext_20261126_001_c84",
+      "class_id": 84,
+      "class_name": "carrot",
+      "pixel_count": 7317,
+      "area_fraction": 0.023818359375,
+      "bbox_xyxy": [
+        360,
+        290,
+        491,
+        401
+      ],
+      "score": null,
+      "demo_status": "selecionada",
+      "needs_review": false,
+      "review_reasons": []
+    }
+  ]
+}
